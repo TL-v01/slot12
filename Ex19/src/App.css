@@ -1,0 +1,35 @@
+.app-shell {
+  padding: 32px 24px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.app-shell h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 3vw, 4rem);
+  color: #2d1b01;
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (max-width: 900px) {
+  .animal-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .animal-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+button {
+  font: inherit;
+}
